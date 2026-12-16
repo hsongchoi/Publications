@@ -1,0 +1,126 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          ods graphics off; /* skip plot images; listing only */
+NOTE: ODS Graphics is OFF.
+4
+5          data kospi;
+6          infile datalines dsd;
+7          input date code :$8. ri;
+8          datalines;
+73         ;
+74         run;
+
+NOTE: The data set WORK.KOSPI has 64 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+75         data all;
+76         infile datalines dsd;
+77         input date rm rf interest_m_ smb hml mom;
+78         datalines;
+86         ;
+87         run;
+
+NOTE: The data set WORK.ALL has 7 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88         proc sort data=kospi;
+89         by date;
+90         run;
+NOTE: There were 64 observations read from the data set WORK.KOSPI.
+NOTE: The data set WORK.KOSPI has 64 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91         proc sort data=all;
+92         by date;
+93         run;
+NOTE: There were 7 observations read from the data set WORK.ALL.
+NOTE: The data set WORK.ALL has 7 observations and 7 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94         data riall;
+95         merge kospi all;
+96         by date;
+97         run;
+
+NOTE: There were 64 observations read from the data set WORK.KOSPI.
+NOTE: There were 7 observations read from the data set WORK.ALL.
+NOTE: The data set WORK.RIALL has 64 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+98
+99         proc sort data=riall;
+100        by code;
+101        run;
+NOTE: There were 64 observations read from the data set WORK.RIALL.
+NOTE: The data set WORK.RIALL has 64 observations and 9 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102        data riall;
+103        set riall;
+104        rirf=ri-rf;
+105        rmrf=rm-rf;
+106        run;
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      8 at 104:8   8 at 105:8
+
+NOTE: There were 64 observations read from the data set WORK.RIALL.
+NOTE: The data set WORK.RIALL has 64 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+107        proc reg data=riall;
+108        model rirf = rmrf;
+109        by code;
+110        output out=reg residual=res;
+111        run;
+112        proc means data=reg;
+NOTE: The data set WORK.REG has 64 observations and 12 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+113        var res;
+114        class code;
+115        output out=res_mean std=stds;
+116        run;
+NOTE: The data set WORK.RES_MEAN has 9 observations and 4 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+117        data res_mean;
+118        set res_mean;
+119        if _type_=0 then delete;
+120        run;
+
+NOTE: There were 9 observations read from the data set WORK.RES_MEAN.
+NOTE: The data set WORK.RES_MEAN has 8 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
