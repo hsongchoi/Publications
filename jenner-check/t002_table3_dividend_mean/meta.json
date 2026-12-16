@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_table3_dividend_mean",
+  "source_file": "Korean-Equity-Duration-Puzzle/Code/table3.sas",
+  "source_blob_sha": "42642bc49ffac96f3abab6a76aeec39c6ed1450b",
+  "source_commit": "0cebe48ffa913d550a08fc85aab0109d12c37fd8",
+  "notes": "Dividend part of table3.sas: per-stock mean dividend (PROC MEANS CLASS code) sorted descending and filtered to positive means. The PROC IMPORT is replaced by a DATALINES block of 8 stocks x 8 months sampled from DIVIDEND_FINAL.csv; the steps are unchanged."
+}

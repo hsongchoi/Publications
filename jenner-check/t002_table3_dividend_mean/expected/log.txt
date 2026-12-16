@@ -1,0 +1,63 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          ods graphics off; /* skip plot images; listing only */
+NOTE: ODS Graphics is OFF.
+4
+5          /*dividend*/
+6          data div;
+7          infile datalines dsd;
+8          input date code :$8. div;
+9          datalines;
+74         ;
+75         run;
+
+NOTE: The data set WORK.DIV has 64 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+76         proc sort data=div;
+77         by code;
+78         run;
+NOTE: There were 64 observations read from the data set WORK.DIV.
+NOTE: The data set WORK.DIV has 64 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79         proc means data=div mean;
+80         var div;
+81         class code;
+82         output out=divmean mean=div_mean; /*�� mean   */
+83         run;
+NOTE: The data set WORK.DIVMEAN has 9 observations and 4 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+84         proc sort data=divmean;
+85         by descending div_mean;
+86         run;
+NOTE: There were 9 observations read from the data set WORK.DIVMEAN.
+NOTE: The data set WORK.DIVMEAN has 9 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+87         data divmean;
+88         set divmean;
+89         if div_mean>0;
+90         run;
+
+NOTE: There were 9 observations read from the data set WORK.DIVMEAN.
+NOTE: The data set WORK.DIVMEAN has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

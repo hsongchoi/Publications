@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table3_stock_risk",
+  "source_file": "Korean-Equity-Duration-Puzzle/Code/table3.sas",
+  "source_blob_sha": "42642bc49ffac96f3abab6a76aeec39c6ed1450b",
+  "source_commit": "0cebe48ffa913d550a08fc85aab0109d12c37fd8",
+  "notes": "First part of table3.sas: merges monthly KOSPI returns with the factor table, regresses excess return on market excess return per stock (PROC REG BY code) and summarizes residuals per stock with PROC MEANS. The three PROC IMPORT calls are replaced by DATALINES blocks holding 8 stocks x 8 months sampled from the repo CSVs; the PROC steps are unchanged."
+}

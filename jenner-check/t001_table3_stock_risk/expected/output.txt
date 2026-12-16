@@ -1,0 +1,306 @@
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     1
+
+
+code=A005380
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   1  197.60252  197.60252      3.88    0.1060
+                          Error                   5  254.79637   50.95927                    
+                          Corrected Total         6  452.39889                               
+
+                               Root MSE             7.13858    R-Square            0.4368
+                               Dependent Mean       0.13950    Adj R-Sq            0.3241
+                               Coeff Var         5117.41577
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   -3.09637   3.15914     -0.98    0.3720
+                              rmrf              1    1.02232   0.51916      1.97    0.1060
+
+
+code=A005930
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   1  709.87280  709.87280     23.51    0.0047
+                          Error                   5  150.94792   30.18958                    
+                          Corrected Total         6  860.82073                               
+
+                               Root MSE             5.49450    R-Square            0.8246
+                               Dependent Mean       7.39378    Adj R-Sq            0.7896
+                               Coeff Var           74.31252
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    1.26063   2.43157      0.52    0.6263
+                              rmrf              1    1.93768   0.39959      4.85    0.0047
+
+
+code=A012330
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   1  240.36852  240.36852     18.83    0.0074
+                          Error                   5   63.81067   12.76213                    
+                          Corrected Total         6  304.17919                               
+
+                               Root MSE             3.57241    R-Square            0.7902
+                               Dependent Mean       0.03378    Adj R-Sq            0.7483
+                               Coeff Var        10575.07465
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1   -3.53510   1.58095     -2.24    0.0756
+                              rmrf              1    1.12753   0.25981      4.34    0.0074
+
+
+code=A015760
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   1   75.61151  75.61151      3.40    0.1243
+                           Error                   5  111.06369  22.21274                    
+                           Corrected Total         6  186.67520                              
+
+                               Root MSE             4.71304    R-Square            0.4050
+                               Dependent Mean       4.53807    Adj R-Sq            0.2861
+                               Coeff Var          103.85565
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    2.53642   2.08573      1.22    0.2782
+                              rmrf              1    0.63239   0.34276      1.84    0.1243
+
+
+code=A028260
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   2.41904   2.41904      0.67    0.4490
+                           Error                   5  17.94306   3.58861                    
+                           Corrected Total         6  20.36210                              
+
+                               Root MSE             1.89436    R-Square            0.1188
+                               Dependent Mean       3.31664    Adj R-Sq           -0.0574
+                               Coeff Var           57.11697
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    2.95861   0.83834      3.53    0.0168
+                              rmrf              1    0.11311   0.13777      0.82    0.4490
+
+
+code=A032830
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     6
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   2.41904   2.41904      0.67    0.4490
+                           Error                   5  17.94306   3.58861                    
+                           Corrected Total         6  20.36210                              
+
+                               Root MSE             1.89436    R-Square            0.1188
+                               Dependent Mean       3.31664    Adj R-Sq           -0.0574
+                               Coeff Var           57.11697
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    2.95861   0.83834      3.53    0.0168
+                              rmrf              1    0.11311   0.13777      0.82    0.4490
+
+
+code=A035420
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     7
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   2.41904   2.41904      0.67    0.4490
+                           Error                   5  17.94306   3.58861                    
+                           Corrected Total         6  20.36210                              
+
+                               Root MSE             1.89436    R-Square            0.1188
+                               Dependent Mean       3.31664    Adj R-Sq           -0.0574
+                               Coeff Var           57.11697
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    2.95861   0.83834      3.53    0.0168
+                              rmrf              1    0.11311   0.13777      0.82    0.4490
+
+
+code=A090430
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     8
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: rirf                                                
+
+                                  Number of Observations Read                        8
+                                  Number of Observations Used                        7
+                                  Number of Observations with Missing Values         1
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   2.41904   2.41904      0.67    0.4490
+                           Error                   5  17.94306   3.58861                    
+                           Corrected Total         6  20.36210                              
+
+                               Root MSE             1.89436    R-Square            0.1188
+                               Dependent Mean       3.31664    Adj R-Sq           -0.0574
+                               Coeff Var           57.11697
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1    2.95861   0.83834      3.53    0.0168
+                              rmrf              1    0.11311   0.13777      0.82    0.4490
+
+
+                                                   The Jenner System            12:09 Wednesday, December 16, 2026     9
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : res Residual
+
+                               N
+                 code        Obs     N            Mean         Std Dev         Minimum         Maximum
+                 -------------------------------------------------------------------------------------
+                 A005380       8     7    2.283887E-15       6.5165989      -9.1456544       6.1552168
+
+                 A005930       8     7    2.537653E-15       5.0157739      -6.5157543       7.1706933
+
+                 A012330       8     7    2.157005E-15       3.2611519      -4.5958808       4.7475334
+
+                 A015760       8     7    5.075305E-16       4.3023965      -4.7834181       8.1654619
+
+                 A028260       8     7    -6.34413E-17       1.7293093      -2.2763169       2.2349923
+
+                 A032830       8     7    -6.34413E-17       1.7293093      -2.2763169       2.2349923
+
+                 A035420       8     7    -6.34413E-17       1.7293093      -2.2763169       2.2349923
+
+                 A090430       8     7    -6.34413E-17       1.7293093      -2.2763169       2.2349923
+                 -------------------------------------------------------------------------------------
+
